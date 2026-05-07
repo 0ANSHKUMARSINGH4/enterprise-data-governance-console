@@ -1,0 +1,65 @@
+{
+    "validation_rules": [
+        {
+            "id": "R001",
+            "name": "Mandatory EmployeeID",
+            "column": "EmployeeID",
+            "type": "required",
+            "severity": "Critical",
+            "description": "EmployeeID must not be null for payroll and record integrity.",
+            "business_impact": "Missing IDs prevent salary processing and database indexing."
+        },
+        {
+            "id": "R002",
+            "name": "Valid Salary Range",
+            "column": "Salary",
+            "type": "range",
+            "min": 10000,
+            "max": 500000,
+            "severity": "High",
+            "description": "Salary must be between 10k and 500k.",
+            "business_impact": "Abnormal salaries suggest data entry errors or fraud risks."
+        },
+        {
+            "id": "R003",
+            "name": "Email Format Validation",
+            "column": "Email",
+            "type": "regex",
+            "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$",
+            "severity": "Medium",
+            "description": "Email must follow standard format.",
+            "business_impact": "Invalid emails break automated communications and internal systems."
+        },
+        {
+            "id": "R004",
+            "name": "Professional Age Bounds",
+            "column": "Age",
+            "type": "range",
+            "min": 18,
+            "max": 65,
+            "severity": "High",
+            "description": "Employees must be between 18 and 65 years old.",
+            "business_impact": "Ensures compliance with labor laws and operational readiness."
+        },
+        {
+            "id": "R005",
+            "name": "Experience Integrity",
+            "column": "Experience",
+            "type": "range",
+            "min": 0,
+            "max": 50,
+            "severity": "Medium",
+            "description": "Years of experience cannot be negative.",
+            "business_impact": "Invalid experience data leads to incorrect seniority leveling."
+        },
+        {
+            "id": "R006",
+            "name": "Joining Date Completion",
+            "column": "JoiningDate",
+            "type": "required",
+            "severity": "High",
+            "description": "Joining date is mandatory for benefits calculation.",
+            "business_impact": "Missing dates prevent tenure-based bonus and leave calculations."
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "thresholds": {
+        "max_null_percentage": 5.0,
+        "max_duplicate_percentage": 2.0,
+        "outlier_sensitivity": 1.5
+    },
+    "cleaning_defaults": {
+        "fill_value_numeric": 0,
+        "fill_value_categorical": "Unknown",
+        "standardize_text": true
+    }
+}

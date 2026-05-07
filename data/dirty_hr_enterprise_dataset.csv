@@ -1,0 +1,23 @@
+EmployeeID,FullName,JoiningDate,Department,Salary,Age,Email,Gender,Experience
+E001,John Doe,2022-01-15,Finance,75000,30,john.doe@enterprise.com,Male,8
+E002,Jane Smith,2023-03-10,HR,65000,28,jane.smith@enterprise.com,Female,5
+E003,  Bob Johnson  ,2021-06-20,IT,2500000,45,bob.j@null,M,15
+E004,Alice Brown,2024-12-01,Sales,55000,22,alice.b@enterprise.com,F,1
+E001,John Doe,2022-01-15,Finance,75000,30,john.doe@enterprise.com,Male,8
+E005,Charlie Davis,2020-11-12,hr,45000,15,charlie.d@enterprise.com,Male,-2
+E006,David Wilson,2023-07-22,Finance,,35,david.w@enterprise,Male,10
+E007,Eve Miller,2022-09-05,Marketing,85000,120,eve.m@enterprise.com,Female,12
+E008,Frank Harris,2021-02-14,IT,95000,33,frank.h@enterprise.com,Male,not_a_number
+E009,Grace Lee,2023-10-30,Sales,60000,,grace.l@enterprise.com,Female,4
+E010,Hank Green,2024-01-01,Finance,70000,29,hank.g@enterprise.com,Male,6
+E011,Ivy Taylor,2023-05-18,HR,58000,26,ivy.t@enterprise.com,F,3
+E012,Jack White,,Sales,52000,24,jack.w@enterprise.com,M,2
+E013,Kelly Black,2022-12-12,Marketing,-5000,27,kelly.b@enterprise.com,Female,5
+E014,Leo King,2023-08-08,IT,88000,31,leo.k@enterprise.com,Male,7
+E002,Jane Smith,2023-03-10,HR,65000,28,jane.smith@enterprise.com,Female,5
+E015,Mona Lisa,2021-04-04,Finance,120000,40,mona.l@enterprise.com,Female,18
+E016,Nick Fury,2023-11-11,SHIELD,150000,50,nick.f@shield.gov,Male,25
+E017,Oscar Wilde,2022-05-05,Sales,62000,32,oscar.w@enterprise.com,M,9
+E018,Peter Parker,2024-02-29,IT,45000,19,spiderman@dailybugle.com,Male,0
+E019,Quinn Fabray,2023-06-06,HR,55000,21,quinn.f@enterprise.com,Female,1
+E020,Rachel Green,2022-07-07,Marketing,72000,25,rachel.g@enterprise.com,Female,3

@@ -1,0 +1,16 @@
+OrderID,CustomerName,OrderDate,ProductCategory,SalesAmount,Quantity,City
+101,John Doe,2023-01-01,Electronics,500,2,New York
+102,Jane Smith,2023-01-02,Clothing,150,1,Los Angeles
+103,  Bob Johnson  ,2023-01-03,Home,2000,5,Chicago
+104,Alice Brown,2023-01-04,Electronics,300,,Houston
+105,John Doe,2023-01-01,Electronics,500,2,New York
+106,Charlie Davis,2023-01-06,Clothing,10000,3,Seattle
+107,David Wilson,2023-01-07,home,450,4,San Francisco
+108,Eve Miller,2023-01-08,Electronics,,2,Boston
+109,Frank Harris,2023-01-09,CLOTHING,250,1,Dallas
+110,Grace Lee,2023-01-10,Home,350,3,Atlanta
+111,John Doe,2023-01-01,Electronics,500,2,New York
+112,Hank Green,2023-01-12,Electronics,200,2,Phoenix
+113,Ivy Taylor,2023-01-13,Clothing,180,1,Miami
+114,Jack White,2023-01-14,Electronics,400,3,
+115,Kelly Black,2023-01-15,Home,300,100,Denver
